@@ -1,6 +1,6 @@
 import os
 
-ENTRY = "SOL 24h low $58.40: $62.9 was rejected twice and there is no bid between the Dec-8 wick at $58.70 and $57.60."
+ENTRY = "SOL 24h low $58.40: two $62.9 rejections and a Dec-8 shelf at $58.70 mean the tape tests $58 first."
 
 
 def main():
